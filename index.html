@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Complex Number Visualizer</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <h1>Complex Number Visualizer</h1>
+    <p>Visualisasi operasi bilangan kompleks</p>
+  </header>
+
+  <main class="main-grid">
+
+    <!-- PANEL KIRI -->
+    <div class="panel">
+
+            <!-- Z1 -->
+        <div class="input-group">
+        <h3>Z₁</h3>
+        <input type="range" id="z1-real" min="-10" max="10" value="0">
+        <input type="range" id="z1-imag" min="-10" max="10" value="0">
+        <p id="z1-display">0 + 0j</p>
+        </div>
+
+        <!-- Z2 -->
+        <div class="input-group">
+        <h3>Z₂</h3>
+        <input type="range" id="z2-real" min="-10" max="10" value="0">
+        <input type="range" id="z2-imag" min="-10" max="10" value="0">
+        <p id="z2-display">0 + 0j</p>
+        </div>
+
+        <div class="ops-buttons">
+        <button data-op="add">+</button>
+        <button data-op="sub">-</button>
+        <button data-op="mul">×</button>
+        <button data-op="div">÷</button>
+        </div>
+
+        <div class="result-box">
+        <p>Hasil:</p>
+        <h2 id="result">0 + 0j</h2>
+        </div>
+
+    </div>
+
+    <!-- PANEL KANAN -->
+    <div class="canvas-wrap">
+      <canvas id="canvas"></canvas>
+    </div>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
